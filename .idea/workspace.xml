@@ -1,4 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d85a589e-2008-4bd6-b8ee-768323a23539" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/config/config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/controllers/clientController.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/controllers/projectController.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/controllers/userAuthController.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/middleware/authMiddleware.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/middleware/errorMiddleware.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/middleware/notFoundMiddleware.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/models/ClientModel.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/models/OtpModel.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/models/ProjectModel.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/models/UserModel.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/routes/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/Common/createService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/Common/deleteService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/Common/detailsByIDService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/Common/listService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/Common/updateService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userCreateService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userDetailsService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userLoginService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userPasswordUpdateService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userResetService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userUpdateService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userVerifyEmailService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/services/userAuth/userVerifyOtpService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/utils/createToken.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server/utils/sendEmailUtility.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3IXXLOBRpZWVsnyOOQwd6G7dltC" />
+  <component name="ProjectViewState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="openDirectoriesWithSingleClick" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.9437.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d85a589e-2008-4bd6-b8ee-768323a23539" name="Changes" comment="" />
+      <created>1787911829451</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787911829451</updated>
+      <workItem from="1787911830398" duration="38000" />
+      <workItem from="1787926421096" duration="610000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
 </project>
